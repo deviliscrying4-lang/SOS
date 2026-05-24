@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "SafeSignal",
+    "slug": "safesignal",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#05091a",
+    "splash": {
+      "backgroundColor": "#05091a",
+      "resizeMode": "contain"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.safesignal.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "SafeSignal needs your location to show nearby safe places and share your position in emergencies.",
+        "NSLocationAlwaysUsageDescription": "SafeSignal needs your location to alert contacts in an emergency."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#05091a"
+      },
+      "package": "com.safesignal.app",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "VIBRATE"
+      ]
+    },
+    "plugins": [
+      "expo-location",
+      "expo-haptics",
+      [
+        "react-native-maps",
+        { "googleMapsApiKey": "YOUR_GOOGLE_MAPS_KEY_HERE" }
+      ]
+    ]
+  }
+}
